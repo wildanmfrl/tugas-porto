@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <nav id="desktop-nav">
+      <div class="logo">Portofolio.</div>
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <nav id="navbar">
+      <div class="logo">Wildan Maulana Rafael</div>
+      <div class="navbar-menu">
+        <div class="navbar-icon" onclick="toggleMenu()">
+        </div>
+        <div class="menu-links">
+          <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </div>
+      </div>
+    </nav>
+    <section id="profile">
+      <div class="section__pic-container">
+        <img src="Media/Profil.png" alt="wildan foto profil" />
+      </div>
+      <div class="section__text">
+        <p class="section__text__p1">Hallo, Aku</p>
+        <h1 class="title">Wildan Maulana Rafael</h1>
+        <p class="section__text__p2">Frontend Developer</p>
+        <div class="btn-container">
+          <button
+            class="btn btn-color-2"
+            onclick="window.open('./media/Cv.pdf')">
+            Download CV
+          </button>
+          <button class="btn btn-color-1" onclick="">
+            Contact Info
+          </button>
+        </div>
+        <div id="socials-container">
+          <img
+            src="./Media/linkedin.png"
+            alt="My LinkedIn profile"
+            class="icon"
+            onclick="location.href='https://linkedin.com/'"/>
+          <img
+            src="./media/github.png"
+            alt="My Github profile"
+            class="icon"
+            onclick="location.href='https://github.com/'"/>
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <p class="section__text__p1">Mari Lebih Jauh</p>
+      <h1 class="title">Mengenal Saya</h1>
+      <div class="section-container">
+        <div class="section__pic-container">
+          <img
+            src="./Media/PIC2.jpg"
+            alt="profil pic 2"
+            class="about-pic"/>
+        </div>
+        <div class="about-details-container">
+          <div class="about-containers">
+            <div class="details-container">
+              <img
+                src="./media/experience.png"
+                alt="Experience icon"
+                class="icon"/>
+              <h3>Experience</h3>
+              <p>1 Month <br />Frontend Development</p>
+            </div>
+            <div class="details-container">
+              <img
+                src="./media/education.png"
+                alt="Education icon"
+                class="icon"/>
+              <h3>Education</h3>
+              <p>Vocational High School<br />Letris Indonesia</p>
+            </div>
+          </div>
+          <div class="text-container">
+            <p>
+              Halo, aku seorang lulusan smk jurusan Teknik Komputer Jaringan tetapi saat ini sedang bekerja di bidang Marketing dan ingin balik lagi ke jalan yang benar menjadi seorang Frontend Development
+            </p>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./media/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow">
+    </section>
+    <section id="projects">
+      <p class="section__text__p1">Browse My Recent</p>
+      <h1 class="title">Projects</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./Media/Project-1.png"
+                alt="Project 1"
+                class="project-img"/>
+            </div>
+            <h2 class="experience-sub-title project-title">Kalkulator sederhana</h2>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'">Github</button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'">Live Demo</button>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./Media/project-3.png"
+                alt="Project 2"
+                class="project-img"/>
+            </div>
+            <h2 class="experience-sub-title project-title">Available Soon</h2>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'">Github</button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'">Live Demo</button>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./Media/project-3.png"
+                alt="Project 3"
+                class="project-img"/>
+            </div>
+            <h2 class="experience-sub-title project-title">Available Soon</h2>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'">Github</button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'">Live Demo</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./media/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow">
+    </section>
+    <section id="contact">
+      <p class="section__text__p1">Tertarik</p>
+      <h1 class="title">Hubungi Saya</h1>
+      <div class="contact-info-upper-container">
+        <div class="contact-info-container">
+          <img
+            src="./media/email.png"
+            alt="Email icon"
+            class="icon contact-icon email-icon"/>
+          <p><a href="mailto:wildanmaulanarafael@gmail.com">wildanmaulanarafael@gmail.com</a></p>
+        </div>
+        <div class="contact-info-container">
+          <img
+            src="./media/linkedin.png"
+            alt="LinkedIn icon"
+            class="icon contact-icon"/>
+          <p><a href="https://www.linkedin.com">Wildanmr</a></p>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <nav>
+        <div class="nav-links-container">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </footer>
+    <script src="script.js"></script>
+    <script type="text/javascript">
+    (function (l) {
+      if (l.search[1] === "/") {
+        var decoded = l.search
+          .slice(1)
+          .split("&")
+          .map(function (s) {
+            return s.replace(/~and~/g, "&");
+          })
+          .join("?");
+        window.history.replaceState(
+          null,
+          null,
+          l.pathname.slice(0, -1) + decoded + l.hash
+        );
+      }
+    })(window.location);
+  </script>
+  </body>
+</html>
